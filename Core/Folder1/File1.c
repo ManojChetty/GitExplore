@@ -1,4 +1,4 @@
-void file1_init(void)
+void File1_Init(void)
 {
-
+  return;
 }
